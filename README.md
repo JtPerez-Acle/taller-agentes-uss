@@ -31,6 +31,18 @@ Pega la **clave de tu equipo** (está en la tarjeta). El script la comprueba y a
 | 20′ | **Construir y verificar** | Pi construye. Ustedes prueban cada criterio en la pestaña **"Tu app"**. Si algo está mal, explíquenselo como a un compañero. ¿Funciona? Agreguen un giro de "Para sorprender". |
 | 10′ | **Mostrar** | Cuatro equipos, dos minutos cada uno: qué funcionó y qué no. |
 
+## ¿Necesitan datos reales?
+
+[apis.md](apis.md) tiene **666 APIs gratis** que su app puede usar sin clave: clima, sismos, libros, arte,
+juegos, radios… Búsquenlas en español:
+
+```bash
+./apis.sh clima
+```
+
+Sin tema (`./apis.sh`) muestra las 17 **probadas antes del taller**. Pi también sabe buscar ahí: pídanle
+*"busca una API de [tema] y pruébala"*.
+
 ## ¿Cuánto crédito nos queda?
 
 Abran otra terminal (botón **+** de la terminal) y escriban:

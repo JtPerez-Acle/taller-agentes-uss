@@ -8,9 +8,17 @@ un giro a la vez. Cada giro es una historia nueva con sus criterios de aceptaci�
 
 ---
 
+### 0 · Elige una API y constrúyele una app
+Hay 666 APIs gratis listas para usar en [apis.md](apis.md). Elijan un tema que les guste y pídanle a Pi:
+*"busca una API gratis de [tema] con `../apis.sh`, pruébala y propónnos 3 apps que podríamos construir"*.
+Pi investiga, verifica que la API responda y propone; ustedes eligen.
+- **Versión mínima:** una página que muestra datos reales de la API, bien presentados.
+- **Para sorprender:** combinen dos APIs (el clima de cada feriado, la radio del país de un Pokémon…),
+  agreguen filtros, gráficos o un juego con los datos.
+
 ### 1 · Sismos de Chile en vivo
-Un mapa con los sismos reales de la última semana, usando los datos públicos del USGS
-(`earthquake.usgs.gov`, formato GeoJSON).
+Un mapa con los sismos reales de la última semana, usando los datos públicos del USGS (✅ probada,
+ver [apis.md](apis.md)).
 - **Versión mínima:** lista de los sismos en Chile de los últimos 7 días, con magnitud, lugar y hora.
 - **Para sorprender:** mapa donde cada sismo es una onda que crece según su magnitud; filtro por
   magnitud; "el más fuerte de la semana" destacado.
