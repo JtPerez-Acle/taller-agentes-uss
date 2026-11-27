@@ -26,10 +26,24 @@ Pega la **clave de tu equipo** (está en la tarjeta). El script la comprueba y a
 
 | Tiempo | Paso | Qué hacer |
 |---|---|---|
-| 5′ | **Historia** | Escriban: *"Como [usuario], quiero [algo], para [lograr algo]"*, con 3 criterios de aceptación. Elijan una idea de [IDEAS.md](IDEAS.md) o traigan la suya. |
+| 5′ | **Historia** | Elijan una idea de [IDEAS.md](IDEAS.md) o traigan la suya: apunten alto. Escriban la historia de su **versión mínima**: *"Como [usuario], quiero [algo], para [lograr algo]"*, con 3 criterios de aceptación. |
 | 5′ | **Plan** | Péguenle la historia a Pi y pídanle un plan **antes** de que escriba código. Corríjanlo. |
-| 20′ | **Construir y verificar** | Pi construye. Ustedes prueban cada criterio en la pestaña **"Tu app"**. Si algo está mal, explíquenselo como a un compañero. |
+| 20′ | **Construir y verificar** | Pi construye. Ustedes prueban cada criterio en la pestaña **"Tu app"**. Si algo está mal, explíquenselo como a un compañero. ¿Funciona? Agreguen un giro de "Para sorprender". |
 | 10′ | **Mostrar** | Cuatro equipos, dos minutos cada uno: qué funcionó y qué no. |
+
+## ¿Cuánto crédito nos queda?
+
+Abran otra terminal (botón **+** de la terminal) y escriban:
+
+```bash
+./saldo.sh
+```
+
+```
+Saldo del equipo: US$4.50 de US$6.00  ███████████████░░░░░ 75%  (usado US$1.50)
+```
+
+También aparece cada vez que corren `./empezar.sh`.
 
 ## Si algo falla
 
