@@ -1,0 +1,41 @@
+# Taller: construye sin escribir código
+
+Masterclass *Del Ctrl+C al Orquestador* · Universidad San Sebastián
+
+En 40 minutos tu equipo construye una app real con un agente de IA (**Pi**). La regla: **nadie escribe
+código a mano**. Ustedes especifican, el agente construye, ustedes verifican.
+
+## 1. Abre tu entorno (2 minutos)
+
+[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/JtPerez-Acle/taller-agentes-uss?quickstart=1)
+
+Haz clic en el botón e inicia sesión con tu cuenta de GitHub. Se abre un editor en el navegador con todo
+instalado. No necesitas instalar nada en tu computador.
+
+## 2. Arranca el agente
+
+En la terminal de abajo escribe:
+
+```bash
+./empezar.sh
+```
+
+Pega la **clave de tu equipo** (está en la tarjeta). El script la comprueba y abre Pi.
+
+## 3. Construyan (siguiendo los 4 pasos de la clase)
+
+| Tiempo | Paso | Qué hacer |
+|---|---|---|
+| 5′ | **Historia** | Escriban: *"Como [usuario], quiero [algo], para [lograr algo]"*, con 3 criterios de aceptación. Elijan una idea de [IDEAS.md](IDEAS.md) o traigan la suya. |
+| 5′ | **Plan** | Péguenle la historia a Pi y pídanle un plan **antes** de que escriba código. Corríjanlo. |
+| 20′ | **Construir y verificar** | Pi construye. Ustedes prueban cada criterio en la pestaña **"Tu app"**. Si algo está mal, explíquenselo como a un compañero. |
+| 10′ | **Mostrar** | Cuatro equipos, dos minutos cada uno: qué funcionó y qué no. |
+
+## Si algo falla
+
+- **La clave no funciona:** revisa letra por letra. Para cambiarla: `./empezar.sh --nueva-clave`.
+- **Saliste de Pi:** vuelve a escribir `./empezar.sh`.
+- **No ves la app:** pídele a Pi *"sirve la app en el puerto 8000"* y abre la pestaña **Puertos** → 8000.
+- **Se acabó el crédito:** avísale al profesor.
+
+La clave de tu equipo tiene un límite de gasto y deja de funcionar después del taller.

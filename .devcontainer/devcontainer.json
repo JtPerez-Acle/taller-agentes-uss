@@ -1,0 +1,14 @@
+{
+  // Entorno del taller: Node 22 (Pi necesita 22.19 o más) y Pi ya instalado. Nada que instalar en tu computador.
+  "name": "Taller de agentes · USS",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  // Versión fija de Pi: la misma que probamos antes del taller.
+  "postCreateCommand": "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.5.2",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "Tu app", "onAutoForward": "openPreview" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["README.md"] }
+  }
+}

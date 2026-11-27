@@ -1,0 +1,6 @@
+# Las claves nunca entran al repositorio.
+.env
+*.key
+clave
+claves.json
+tarjetas.html
