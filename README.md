@@ -2,7 +2,7 @@
 
 Masterclass *Del Ctrl+C al Orquestador* · Universidad San Sebastián
 
-En 40 minutos tu equipo construye una app real con un agente de IA (**Pi**). La regla: **nadie escribe
+En 20 minutos tu equipo construye una app real con un agente de IA (**Pi**). La regla: **nadie escribe
 código a mano**. Ustedes especifican, el agente construye, ustedes verifican.
 
 ## 1. Abre tu entorno (2 minutos)
@@ -26,10 +26,10 @@ Pega la **clave de tu equipo** (está en la tarjeta). El script la comprueba y a
 
 | Tiempo | Paso | Qué hacer |
 |---|---|---|
-| 5′ | **Historia** | Elijan una idea de [IDEAS.md](IDEAS.md) o traigan la suya: apunten alto. Escriban la historia de su **versión mínima**: *"Como [usuario], quiero [algo], para [lograr algo]"*, con 3 criterios de aceptación. |
-| 5′ | **Plan** | Péguenle la historia a Pi y pídanle un plan **antes** de que escriba código. Corríjanlo. |
-| 20′ | **Construir y verificar** | Pi construye. Ustedes prueban cada criterio en la pestaña **"Tu app"**. Si algo está mal, explíquenselo como a un compañero. ¿Funciona? Agreguen un giro de "Para sorprender". |
-| 10′ | **Mostrar** | Cuatro equipos, dos minutos cada uno: qué funcionó y qué no. |
+| 3′ | **Historia** | Elijan una idea de [IDEAS.md](IDEAS.md) o traigan la suya: apunten alto. Escriban la historia de su **versión mínima**: *"Como [usuario], quiero [algo], para [lograr algo]"*, con 3 criterios de aceptación. |
+| 2′ | **Plan** | Péguenle la historia a Pi y pídanle un plan **antes** de que escriba código. Corríjanlo. |
+| 10′ | **Construir y verificar** | Pi construye. Ustedes prueban cada criterio en la pestaña **"Tu app"**. Si algo está mal, explíquenselo como a un compañero. ¿Funciona? Agreguen un giro de "Para sorprender". |
+| 5′ | **Mostrar** | Dos o tres equipos, un minuto cada uno: qué funcionó y qué no. |
 
 ## ¿Necesitan datos reales?
 
